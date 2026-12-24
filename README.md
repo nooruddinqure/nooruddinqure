@@ -12,10 +12,11 @@ Head of AI at **One Health Partners**, a US specialty-care group. I lead a team 
 
 **Stack.** Python · PyTorch · LightGBM · SQL · LLMs (retrieval, evaluation, structured output) · knowledge graphs
 
-**Projects**
-- [clinical-ai-api](https://github.com/nooruddinqure/clinical-ai-api): wound-care AI tools (healing summaries, text-to-SQL, note extraction, image classification, measurement)
-- [genetic-report-llm](https://github.com/nooruddinqure/genetic-report-llm): LLM-drafted genetic consultation reports from EHR data and gene variants
-- [clinical-horizon-forecasting](https://github.com/nooruddinqure/clinical-horizon-forecasting): 1–7 day discharge forecasting with forward-in-time validation (synthetic data)
-- [wound-measurement](https://github.com/nooruddinqure/wound-measurement): wound length and width in cm from a photo
+**Projects** (general tools, use them with your own data)
+- [llm-text-to-sql](https://github.com/nooruddinqure/llm-text-to-sql): ask any SQL database a question in plain English, with safety checks and self-repair
+- [llm-json-extractor](https://github.com/nooruddinqure/llm-json-extractor): turn clinical notes or any text into JSON that always fits your schema
+- [genetic-report-llm](https://github.com/nooruddinqure/genetic-report-llm): draft genetic consultation reports from clinical data and ACMG variants
+- [clinical-horizon-forecasting](https://github.com/nooruddinqure/clinical-horizon-forecasting): 1–7 day discharge forecasting with forward-in-time validation
+- [reference-marker-measurement](https://github.com/nooruddinqure/reference-marker-measurement): measure objects in a photo in cm using a reference sticker
 
 [LinkedIn](https://www.linkedin.com/in/nooruddinqureshi) · [ORCID](https://orcid.org/0000-0001-7774-812X)
