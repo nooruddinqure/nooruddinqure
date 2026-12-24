@@ -12,6 +12,10 @@ Head of AI at **One Health Partners**, a US specialty-care group. I lead a team 
 
 **Stack.** Python · PyTorch · LightGBM · SQL · LLMs (retrieval, evaluation, structured output) · knowledge graphs
 
-Most of my work is clinical and private, so it isn't shown here.
+**Projects**
+- [clinical-ai-api](https://github.com/nooruddinqure/clinical-ai-api): wound-care AI tools (healing summaries, text-to-SQL, note extraction, image classification, measurement)
+- [genetic-report-llm](https://github.com/nooruddinqure/genetic-report-llm): LLM-drafted genetic consultation reports from EHR data and gene variants
+- [clinical-horizon-forecasting](https://github.com/nooruddinqure/clinical-horizon-forecasting): 1–7 day discharge forecasting with forward-in-time validation (synthetic data)
+- [wound-measurement](https://github.com/nooruddinqure/wound-measurement): wound length and width in cm from a photo
 
 [LinkedIn](https://www.linkedin.com/in/nooruddinqureshi) · [ORCID](https://orcid.org/0000-0001-7774-812X)
